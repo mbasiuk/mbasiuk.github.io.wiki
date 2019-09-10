@@ -1,0 +1,1 @@
+[DOCTYPE](https://emails.hteumeuleu.com/which-doctype-should-you-use-in-html-emails-cd323fdb793c)
